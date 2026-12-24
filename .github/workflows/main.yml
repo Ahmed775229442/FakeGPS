@@ -110,6 +110,8 @@ jobs:
               <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
               <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
                   android:maxSdkVersion="28" />
+              <!-- ✅ الإذن الأساسي الذي كان مفقوداً -->
+              <uses-permission android:name="android.permission.ACCESS_MOCK_LOCATION" />
 
               <application
                   android:allowBackup="true"
